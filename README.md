@@ -68,7 +68,7 @@ Projects I am working on right now, from a multi-role management system to algor
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🏎️ <a href="https://github.com/Chonf-pkz/Jetson-Nano">Jetson AI Racer</a></strong> <sub>(ongoing)</sub><br /><br />
+      <strong>🏎️ <a href="https://github.com/Chonf-pkz/Jetson-FA26">Jetson AI Racer</a></strong> <sub>(ongoing)</sub><br /><br />
       A self-driving JetRacer model car on Jetson Nano with a LiDAR, running ROS Melodic and SLAM (GMapping) visualized in RViz. A compact PilotNet-style network predicts the steering angle from the camera, exported to ONNX for the Jetson. I wrote the step-by-step guide for starting the car, LiDAR and SLAM, and for fixing duplicate ROS nodes.
     </td>
     <td width="50%" valign="top">
